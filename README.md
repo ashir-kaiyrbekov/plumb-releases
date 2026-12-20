@@ -1,5 +1,9 @@
 # Plumb
 
-Установщики и обновления Plumb для Revit 2023–2027.
+Plumb связывает Autodesk Revit с ИИ-ассистентом (Claude, Codex, Cursor и другими). Задачу описываете обычными словами, а ИИ выполняет C#-скрипты прямо в открытой модели — с пробным запуском и откатом при ошибке.
 
-Скачать: [последний выпуск](https://github.com/ashirbek07/plumb-releases/releases/latest).
+**[Скачать последнюю версию](https://github.com/ashir-kaiyrbekov/plumb-releases/releases/latest)** — файл `Plumb-Setup-<версия>.exe`.
+
+Поддерживаются Revit 2023–2027, Windows 10 и 11. Права администратора не нужны.
+
+В этом репозитории только установщики и сведения об обновлениях.
