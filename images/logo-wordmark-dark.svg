@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="366" height="140" viewBox="0 0 366 140" role="img" aria-label="Plumb">
+  <!-- Знак Plumb со словом, для тёмного фона. Буквы нарисованы контурами, шрифт не нужен -->
+  <g fill="none" stroke="#F0F3F5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10,46 A30,30 0 1 1 70,46 A30,30 0 1 1 10,46 Z M40,76 V124"/>
+    <path d="M106,102 V41.5 H123 a16.5,16.5 0 0 1 0,33 H106 M160.5,102 V33 M184.5,55 V81.5 a15,15 0 0 0 30,0 M214.5,55 V102 M239.5,102 V55 M239.5,73.5 a13.5,13.5 0 0 1 27,0 V102 M266.5,73.5 a13.5,13.5 0 0 1 27,0 V102 M318.5,102 V33 M318.5,78.5 a18.5,18.5 0 1 1 37,0 a18.5,18.5 0 1 1 -37,0 Z" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+  <path d="M28,46 A12,12 0 1 1 52,46 A12,12 0 1 1 28,46 Z" fill="#22B968"/>
+</svg>
