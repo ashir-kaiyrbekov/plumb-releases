@@ -1,6 +1,6 @@
 # Plumb
 
-Plumb связывает Autodesk Revit с ИИ-ассистентом (Claude, Codex, Cursor и другими). Задачу описываете обычными словами, а ИИ выполняет C#-скрипты прямо в открытой модели — с пробным запуском и откатом при ошибке.
+Plumb связывает Autodesk Revit с ИИ-ассистентом (Claude, Codex, Cursor и другими). Задачу описываете обычными словами, а ИИ выполняет C#-скрипты прямо в открытой модели.
 
 **[Скачать последнюю версию](https://github.com/ashir-kaiyrbekov/plumb-releases/releases/latest)** — файл `Plumb-Setup-<версия>.exe`.
 
